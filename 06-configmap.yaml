@@ -8,8 +8,7 @@ data:
       username: system:node:{{EC2PrivateDNSName}}
   mapUsers: |
     - groups:
-      - roboshop-pod-reader
-      userarn: arn:aws:iam::160885265516:user/ramesh
+      userarn: arn:aws:iam::160885265516:user/ramesh      
       username: ramesh
 kind: ConfigMap
 metadata:
@@ -17,3 +16,6 @@ metadata:
   name: aws-auth
   namespace: kube-system
   uid: da59995d-6065-44d7-9249-2e09f4f1fdcb
+
+
+  #    userarn: arn:aws:iam::160885265516:user/ramesh --ni system user create cheyakia id edi
